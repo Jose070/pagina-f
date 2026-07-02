@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reservar Cita - Biodent</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar modelo-obligatorio">
+            <div class="contenedor-logo">
+                <img src="logo-biodent.png" alt="Logo Biodent" class="logo-biodent">
+            </div>
+            <ul class="menu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="#">Especialistas</a></li>
+                <li><a href="#">Sedes</a></li>
+                <li><a href="#">Promociones</a></li>
+                <li><a href="citas.html">Citas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="seccion-citas-hero modelo-obligatorio">
+            <h1>🗓️ Reserva tu Cita</h1>
+            <p>Completa el formulario y nos pondremos en contacto contigo para confirmar tu cita.</p>
+        </section>
+
+        <div class="citas-contenedor">
+
+            <!-- FORMULARIO DE CITA -->
+            <article class="formulario-cita modelo-obligatorio">
+                <h3>Datos de la Cita</h3>
+
+                <div class="campo">
+                    <label for="nombre">Nombre completo *</label>
+                    <input type="text" id="nombre" placeholder="Ej: Jose Manuel Q.S">
+                </div>
+
+                <div class="campo">
+                    <label for="dni">DNI *</label>
+                    <input type="text" id="dni" placeholder="Ej: 12345678" maxlength="8">
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono *</label>
+                    <input type="text" id="telefono" placeholder="Ej: 999 888 777">
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" placeholder="Ej: correo@gmail.com">
+                </div>
+
+                <div class="campo">
+                    <label for="servicio">Servicio requerido *</label>
+                    <select id="servicio">
+                        <option value="">-- Selecciona un servicio --</option>
+                        <option value="Restauraciones">Restauraciones Dentales</option>
+                        <option value="Profilaxis">Profilaxis y Limpieza</option>
+                        <option value="Blanqueamiento">Blanqueamiento Dental</option>
+                        <option value="Ortodoncia">Ortodoncia</option>
+                        <option value="Endodoncia">Endodoncia</option>
+                        <option value="Implantes">Implantes Dentales</option>
+                        <option value="Exodoncia">Exodoncia</option>
+                        <option value="Odontopediatria">Odontopediatría</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha preferida *</label>
+                    <input type="date" id="fecha">
+                </div>
+
+                <div class="campo">
+                    <label for="hora">Hora preferida *</label>
+                    <select id="hora">
+                        <option value="">-- Selecciona un horario --</option>
+                        <option value="08:00">08:00 am</option>
+                        <option value="09:00">09:00 am</option>
+                        <option value="10:00">10:00 am</option>
+                        <option value="11:00">11:00 am</option>
+                        <option value="12:00">12:00 pm</option>
+                        <option value="14:00">02:00 pm</option>
+                        <option value="15:00">03:00 pm</option>
+                        <option value="16:00">04:00 pm</option>
+                        <option value="17:00">05:00 pm</option>
+                        <option value="18:00">06:00 pm</option>
+                        <option value="19:00">07:00 pm</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje adicional</label>
+                    <textarea id="mensaje" rows="3" placeholder="Cuéntanos brevemente tu caso o consulta..."></textarea>
+                </div>
+
+                <div class="campo-botones">
+                    <button class="btn" id="btn-reservar">Reservar Cita</button>
+                    <button class="btn btn-limpiar" id="btn-limpiar">Limpiar</button>
+                </div>
+
+                <!-- MENSAJE DE CONFIRMACIÓN -->
+                <div id="mensaje-confirmacion" class="mensaje-confirmacion" style="display:none;"></div>
+                <div id="mensaje-error" class="mensaje-error" style="display:none;"></div>
+            </article>
+
+            <!-- PANEL INFORMATIVO -->
+            <aside class="panel-info modelo-obligatorio">
+                <h3>📍 Información de Contacto</h3>
+                <p>📌 Ctra. Longitudinal de la Sierra Sur - Cusco</p>
+                <p>📞 984-394-118</p>
+                <p>📧 contacto@biodent.pe</p>
+
+                <h3>🕐 Horarios de Atención</h3>
+                <ul class="lista-horarios">
+                    <li>Lunes a Viernes: 8:00 am — 8:00 pm</li>
+                    <li>Sábados: 8:00 am — 2:00 pm</li>
+                    <li>Domingos: Cerrado</li>
+                </ul>
+
+                <h3>✅ Citas Registradas</h3>
+                <div id="lista-citas">
+                    <p class="sin-citas">No hay citas registradas aún.</p>
+                </div>
+
+                <button class="btn btn-ver-citas" id="btn-ver-citas">Ver todas mis citas</button>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="modelo-obligatorio">
+        <center>
+            <p>&copy; 2026 Biodent - Consultorio Odontológico</p>
+            <p><a href="index.html" style="color:rgba(255,255,255,0.7); margin:0 10px;">Inicio</a>
+               <a href="servicios.html" style="color:rgba(255,255,255,0.7); margin:0 10px;">Servicios</a></p>
+        </center>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a class="whatsapp" href="https://wa.me/51984394118" target="_blank" rel="noopener noreferrer">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <script src="comun.js"></script>
+    <script src="citas.js"></script>
+</body>
+</html>

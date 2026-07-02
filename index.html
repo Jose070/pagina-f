@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Biodent - Consultorio Odontológico</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar modelo-obligatorio">
+            <div class="contenedor-logo">
+                <img src="logo-biodent.png" alt="Logo Biodent" class="logo-biodent">
+            </div>
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="servicios.html" target="_blank">Servicios</a></li>
+                <li><a href="#">Especialistas</a></li>
+                <li><a href="#">Sedes</a></li>
+                <li><a href="#">Promociones</a></li>
+                <li><a href="citas.html" target="_blank">Citas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="seccion-con-acordeon">
+
+            <!-- COLUMNA IZQUIERDA: ACORDEÓN + IMAGEN HOVER -->
+            <div class="columna-izquierda">
+
+                <!-- ACORDEÓN DE IMÁGENES -->
+                <div class="galeria-contenedor">
+                    <div class="tarjeta" style="background-image:url('https://images.unsplash.com/photo-1606811971618-4486d14f3f99?q=80&w=1000&auto=format&fit=crop');">
+                        <div class="contenido">
+                            <h2>Limpieza</h2>
+                            <a href="servicios.html" target="_blank">Ver más<span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                    <div class="tarjeta" style="background-image:url('https://images.unsplash.com/photo-1609840114035-3c981b782dfe?q=80&w=1000&auto=format&fit=crop');">
+                        <div class="contenido">
+                            <h2>Ortodoncia</h2>
+                            <a href="servicios.html" target="_blank">Ver más<span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                    <div class="tarjeta" style="background-image:url('https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?q=80&w=800&auto=format&fit=crop');">
+                        <div class="contenido">
+                            <h2>Blanqueamiento</h2>
+                            <a href="servicios.html" target="_blank">Ver más<span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                    <div class="tarjeta" style="background-image:url('https://images.unsplash.com/photo-1629909615184-74f495363b67?q=80&w=1000&auto=format&fit=crop');">
+                        <div class="contenido">
+                            <h2>Implantes</h2>
+                            <a href="servicios.html" target="_blank">Ver más<span class="arrow">→</span></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGEN INTERACTIVA CON HOVER -->
+                <section class="tarjeta-hover-dental">
+                    <h2>Galería Interactiva</h2>
+                    <img
+                        id="imagen-hover"
+                        src="https://images.unsplash.com/photo-1588776814546-1ffbb4e7b2d7?q=80&w=900&auto=format&fit=crop"
+                        alt="Consultorio dental"
+                        onmouseover="cambiarImagen()"
+                        onmouseout="volverImagen()"
+                    >
+                    <p class="descripcion-hover">Pasa el mouse sobre la imagen para ver más</p>
+                </section>
+
+            </div>
+
+            <!-- GALERÍA DE TARJETAS DE SERVICIOS -->
+            <section class="galeria">
+                <article class="tarjeta-flex modelo-obligatorio">
+                    <h3>Restauraciones</h3>
+                    <p>Recupera la forma y función de tus dientes.</p>
+                    <button class="btn" onclick="window.open('citas.html','_blank')">Ver más</button>
+                </article>
+
+                <article class="tarjeta-flex modelo-obligatorio">
+                    <h3>Profilaxis</h3>
+                    <p>Limpieza profesional y prevención de caries.</p>
+                    <button class="btn" onclick="window.open('citas.html','_blank')">Solicitar</button>
+                </article>
+
+                <article class="tarjeta-flex modelo-obligatorio">
+                    <h3>Blanqueamiento</h3>
+                    <p>Dientes más blancos en una sola sesión.</p>
+                    <button class="btn" onclick="window.open('citas.html','_blank')">Más info</button>
+                </article>
+
+                <article class="tarjeta-flex modelo-obligatorio">
+                    <h3>Endodoncia</h3>
+                    <p>Salva tu diente con tratamiento de conductos.</p>
+                    <button class="btn" onclick="window.open('citas.html','_blank')">Detalles</button>
+                </article>
+
+                <article class="tarjeta-flex modelo-obligatorio">
+                    <h3>Exodoncia</h3>
+                    <p>Extracciones seguras y sin dolor.</p>
+                    <button class="btn" onclick="window.open('citas.html','_blank')">Agendar</button>
+                </article>
+            </section>
+
+        </div>
+
+        <!-- MISIÓN Y VISIÓN -->
+        <div class="seccion-mision-vision">
+            <article class="tarjeta-mv modelo-obligatorio">
+                <div class="mv-icono">🎯</div>
+                <h3>Nuestra Misión</h3>
+                <p>Brindar atención odontológica de alta calidad, con calidez humana y tecnología de vanguardia, mejorando la salud bucal y la calidad de vida de nuestros pacientes en cada visita.</p>
+            </article>
+            <article class="tarjeta-mv modelo-obligatorio">
+                <div class="mv-icono">🌟</div>
+                <h3>Nuestra Visión</h3>
+                <p>Ser el consultorio odontológico líder en la región, reconocido por la excelencia en nuestros tratamientos, la confianza de nuestros pacientes y el compromiso permanente con la salud dental.</p>
+            </article>
+        </div>
+
+        <div class="seccion-principal modelo-obligatorio">
+            <article class="bloque-texto">
+                <h1>Tu Sonrisa es Nuestra Prioridad</h1>
+                <p>En Biodent contamos con especialistas certificados y equipos de última generación para cuidar tu salud bucal.</p>
+                <button class="btn" onclick="window.open('citas.html','_blank')">Reserva tu Cita</button>
+            </article>
+
+            <aside class="bloque-imagen">
+                <h3>Información adicional</h3>
+                <div class="buscador">
+                    <h4>Buscador</h4>
+                    <input type="text" placeholder="Escribe tu búsqueda...">
+                    <button type="submit">Buscar</button>
+                </div>
+            </aside>
+        </div>
+
+        <!-- CONTACTO / REDES SOCIALES -->
+        <article id="contacto" class="modelo-obligatorio">
+            <h3>Contacto</h3>
+            <p>Puedes encontrarnos en nuestras redes sociales:</p>
+            <h4>Redes Sociales</h4>
+            <ul>
+                <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                <li><a href="https://www.tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+                <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                <li><a href="https://x.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+            </ul>
+        </article>
+
+    </main>
+
+    <footer class="modelo-obligatorio">
+        <center>
+            <p>&copy; 2026 Biodent - Consultorio Odontológico</p>
+            <p><a href="servicios.html" target="_blank" style="color:rgba(255,255,255,0.7); margin:0 10px;">Servicios</a>
+               <a href="citas.html" target="_blank" style="color:rgba(255,255,255,0.7); margin:0 10px;">Reservar Cita</a></p>
+        </center>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+    <a class="whatsapp" href="https://wa.me/51984394118" target="_blank" rel="noopener noreferrer">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </a>
+
+    <script src="comun.js"></script>
+    <script src="buscador.js"></script>
+    <script>
+        // Imagen inicial
+        var imagenInicial = "https://images.unsplash.com/photo-1588776814546-1ffbb4e7b2d7?q=80&w=900&auto=format&fit=crop";
+
+        // 2 imágenes que rotan al pasar el mouse (relacionadas al consultorio dental)
+        var imagenesHover = [
+            "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?q=80&w=900&auto=format&fit=crop",
+            "https://images.unsplash.com/photo-1629909615184-74f495363b67?q=80&w=900&auto=format&fit=crop"
+        ];
+
+        var indiceHover   = 0;
+        var intervaloHover = null;
+
+        function cambiarImagen() {
+            indiceHover = 0;
+            var img = document.getElementById("imagen-hover");
+            img.src = imagenesHover[indiceHover];
+            img.alt = "Tratamiento dental";
+
+            // Cambia de imagen cada 1.5 segundos mientras el mouse esté encima
+            intervaloHover = setInterval(function() {
+                indiceHover = (indiceHover + 1) % imagenesHover.length;
+                img.src = imagenesHover[indiceHover];
+            }, 1500);
+        }
+
+        function volverImagen() {
+            clearInterval(intervaloHover);
+            var img = document.getElementById("imagen-hover");
+            img.src = imagenInicial;
+            img.alt = "Consultorio dental";
+        }
+    </script>
+</body>
+</html>
